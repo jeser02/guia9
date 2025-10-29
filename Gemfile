@@ -18,7 +18,7 @@ gem "stimulus-rails"
 gem "jbuilder"
 
 # Gemfile (añadir)
-gem 'sass-rails', '~> 5.0'      
+gem 'sass-rails', '~> 6.0'      
 gem 'bootstrap-sass', '3.3.7'  
 gem 'jquery-rails'             
 
