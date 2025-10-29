@@ -19,7 +19,7 @@ gem "jbuilder"
 
 # Gemfile (añadir)
 gem 'sass-rails', '~> 5.0'      
-gem 'bootstrap-sass', '3.3.7'  
+gem 'bootstrap-sass', '3.4.1'  
 gem 'jquery-rails'             
 
 # Use Active Model has_secure_password [https://guides.rubyonrails.org/active_model_basics.html#securepassword]
